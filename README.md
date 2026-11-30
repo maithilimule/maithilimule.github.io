@@ -7,5 +7,5 @@ I have three years of professional experience in the media and entertainment ind
 
 Beyond my professional interests, I am passionate about the performing arts, creativity and storytelling. I'm always keen to explore new ideas, learn new skills and experiment with creative projects.
 ## Connect with me
-- [LinkedIn](www.linkedin.com/in/maithili-mule-9528b718b)
+- [LinkedIn](https://www.linkedin.com/in/maithili-mule-9528b718b/)
 - Email : maithilimule@gmail.com
